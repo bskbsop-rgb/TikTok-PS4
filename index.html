@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <title>TikTok PS4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="note">♪</span> TikTok <b>PS4</b></div>
+    <span class="tag">نسخة تجريبية</span>
+  </header>
+
+  <main class="app">
+    <section id="feed" class="feed" aria-label="موجز الفيديوهات">
+      <article class="video-card">
+        <video id="video" class="video" playsinline preload="metadata"></video>
+        <div id="emptyState" class="empty-state">
+          <div class="play-mark">▶</div>
+          <h1>أهلاً بك في TikTok PS4</h1>
+          <p>هذا مشغل فيديو حقيقي. أضف رابط MP4 مباشر من زر «إضافة فيديو».</p>
+          <button id="addFirstBtn" class="primary">إضافة فيديو</button>
+        </div>
+        <div class="shade"></div>
+        <div class="video-meta">
+          <div class="creator" id="creator">@nexora</div>
+          <p id="caption">مشغل فيديوهات TikTok PS4</p>
+        </div>
+        <div class="actions">
+          <button id="likeBtn" class="action"><span>♥</span><small id="likeCount">0</small></button>
+          <button id="commentBtn" class="action"><span>●</span><small>تعليق</small></button>
+          <button id="playBtn" class="action"><span id="playIcon">▶</span><small>تشغيل</small></button>
+          <button id="nextBtn" class="action"><span>↓</span><small>التالي</small></button>
+        </div>
+        <div class="progress"><div id="progressBar"></div></div>
+      </article>
+    </section>
+
+    <nav class="bottom-nav">
+      <button class="active" id="homeBtn">الرئيسية</button>
+      <button id="addBtn">＋ إضافة فيديو</button>
+      <button id="profileBtn">حسابي</button>
+    </nav>
+  </main>
+
+  <dialog id="addDialog">
+    <form method="dialog" id="addForm">
+      <h2>إضافة فيديو</h2>
+      <label for="videoUrl">رابط MP4 مباشر</label>
+      <input id="videoUrl" type="url" placeholder="https://example.com/video.mp4" required>
+      <label for="videoCaption">وصف الفيديو</label>
+      <input id="videoCaption" type="text" placeholder="اكتب وصفاً قصيراً">
+      <label for="videoCreator">اسم الحساب</label>
+      <input id="videoCreator" type="text" placeholder="@username" value="@nexora">
+      <div class="dialog-actions">
+        <button type="button" id="cancelAdd">إلغاء</button>
+        <button type="submit" class="primary">إضافة</button>
+      </div>
+      <p class="hint">استخدم رابط ملف فيديو مباشر ينتهي غالباً بـ .mp4، وليس رابط صفحة مشاهدة.</p>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

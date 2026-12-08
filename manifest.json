@@ -1,0 +1,10 @@
+{
+  "name": "TikTok PS4",
+  "short_name": "TikTok PS4",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#fe2c55",
+  "lang": "ar",
+  "dir": "rtl"
+}

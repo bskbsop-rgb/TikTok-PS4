@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>TikTok PS4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">♪</span> TikTok <b>PS4</b></div>
+    <div class="status">نسخة تجريبية</div>
+  </header>
+
+  <main class="app">
+    <section class="feed" aria-label="الفيديوهات">
+      <div class="video-card" id="videoCard">
+        <div class="video-placeholder">
+          <div class="play-symbol">▶</div>
+          <p id="videoTitle">أهلاً بك في TikTok PS4</p>
+          <small>واجهة تجريبية — أضف رابط فيديو من ملف app.js</small>
+        </div>
+        <div class="video-info">
+          <div>
+            <strong id="creator">@nexora</strong>
+            <p id="caption">هذه بداية مشروع تيك توك للبلايستيشن.</p>
+          </div>
+          <div class="actions">
+            <button id="likeBtn" aria-label="إعجاب"><span>♥</span><small id="likeCount">0</small></button>
+            <button id="commentBtn" aria-label="تعليقات"><span>●</span><small>تعليق</small></button>
+            <button id="nextBtn" aria-label="الفيديو التالي"><span>↓</span><small>التالي</small></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <nav class="bottom-nav">
+      <button class="active">الرئيسية</button>
+      <button id="searchBtn">بحث</button>
+      <button id="profileBtn">حسابي</button>
+    </nav>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

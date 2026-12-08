@@ -1,0 +1,10 @@
+{
+  "name": "Tomato Tik",
+  "short_name": "Tomato Tik",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#fe2c55",
+  "lang": "ar",
+  "dir": "rtl"
+}
